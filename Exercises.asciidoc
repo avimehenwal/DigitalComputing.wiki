@@ -4,4 +4,8 @@ VHDL lab implimentation exercises
 
 .Basics
 . Implementing 8x1 MUX and 1x8 DEMUX
+
+.Advanced
+. Implementing stopwatch
+FSM:: Finite State Machine
 ====
