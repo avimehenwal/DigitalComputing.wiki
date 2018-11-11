@@ -1,0 +1,4 @@
+Welcome to the DigitalComputing wiki!
+
+- Whats the difference b/w Components and Entity in VHDL?
+- How do I import components created in other files to my test-bench?
