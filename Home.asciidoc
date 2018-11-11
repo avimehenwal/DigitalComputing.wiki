@@ -5,4 +5,7 @@ Whats the difference b/w Components and Entity in VHDL?::
  https://electronics.stackexchange.com/questions/16692/vhdl-component-vs-entity#answer-16696
 How to specify which entity and architecture to use?::
  https://electronics.stackexchange.com/questions/213314/how-does-a-structural-architecture-know-which-entity-to-use
-How do I import components created in other files to my test-bench?::
+How do I instantiate VHDL components? 4 ways to instantiate::
+ http://insights.sigasi.com/tech/four-and-half-ways-write-vhdl-instantiations.html
+What is *work.* in VHDL?::
+ its the current working directory. http://insights.sigasi.com/tech/work-not-vhdl-library.html
