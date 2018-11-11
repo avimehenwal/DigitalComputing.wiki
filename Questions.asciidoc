@@ -9,3 +9,12 @@ How do I instantiate VHDL components? 4 ways to instantiate::
  http://insights.sigasi.com/tech/four-and-half-ways-write-vhdl-instantiations.html
 What is *work.* in VHDL?::
  its the current working directory. http://insights.sigasi.com/tech/work-not-vhdl-library.html
+How are components mapped to architecture?::
+ Components are defined _under_ architecture block and before _begin_. They make logical units *within* entity
+ http://web.engr.oregonstate.edu/~traylor/ece474/vhdl_lectures/component_instantiaton.pdf
+How does a clock works in VHDL?::
+ must be implemented in/through a test-bench.
+VHDL - How should I create a clock in a testbench?::
+ https://stackoverflow.com/questions/17904514/vhdl-how-should-i-create-a-clock-in-a-testbench
+
+
