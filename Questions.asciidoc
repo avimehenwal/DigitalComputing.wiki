@@ -10,6 +10,8 @@ How do I instantiate VHDL components? 4 ways to instantiate::
 What is *work.* in VHDL?::
  its the current working directory. http://insights.sigasi.com/tech/work-not-vhdl-library.html
 How are components mapped to architecture?::
+ A component declaration does not define which entity/architecture pair is bound to each instance. Such an information is defined by *configuration.*
+ http://www.vhdl.renerta.com/mobile/source/vhd00016.htm
  Components are defined _under_ architecture block and before _begin_. They make logical units *within* entity
  http://web.engr.oregonstate.edu/~traylor/ece474/vhdl_lectures/component_instantiaton.pdf
 How does a clock works in VHDL?::
