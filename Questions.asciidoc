@@ -21,6 +21,7 @@ VHDL - How should I create a clock in a testbench?::
 Difference b/w FPGA and processor?::
  high level language source code -> compiler -> Memory r/w -> processor
  HDL program to configure the FPGA hardware
+
 .fpga
 . processing of data flows (data intensive)
 . massive parallel algorithms
