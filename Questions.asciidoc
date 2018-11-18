@@ -18,5 +18,8 @@ How does a clock works in VHDL?::
  must be implemented in/through a test-bench.
 VHDL - How should I create a clock in a testbench?::
  https://stackoverflow.com/questions/17904514/vhdl-how-should-i-create-a-clock-in-a-testbench
+Difference b/w FPGA and processor?::
+ high level language source code -> compiler -> Memory r/w -> processor
+ HDL program to configure the FPGA hardware
 
 
